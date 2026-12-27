@@ -1,0 +1,5 @@
+                                                                                     bytes_in       bytes_out
+launchd.1                                                                                             0 B             0 B
+apsd.394                                                                                           1631 KiB        1022 KiB
+mDNSResponder.482                                                                                4775 MiB          56 MiB
+Google Chrome Helper (Renderer).12345      1 GiB    512 KiB

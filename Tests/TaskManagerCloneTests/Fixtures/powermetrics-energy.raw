@@ -1,0 +1,453 @@
+Machine model: Mac16,8
+OS version: 26B131
+Boot arguments: 
+Boot time: Thu Nov 26 08:52:19 2026
+
+
+
+*** Sampled system activity (Sat Dec 12 12:42:01 2026 -0400) (3241.42ms elapsed) ***
+
+*** Running tasks ***
+
+Name                               ID     CPU ms/s  User%  Deadlines (<2 ms, 2-5 ms)  Wakeups (Intr, Pkg idle)  Energy Impact
+DEAD_TASKS                         -1     637.44    84.64  0.00    0.00               4.32    0.00              1203.49         
+WindowServer                       424    146.67    74.26  82.08   0.31               454.23  0.00              452.83          
+Finder                             663    71.36     43.21  0.00    0.00               1.85    0.00              288.00          
+kernel_task                        0      208.55    0.00   912.47  0.00               2574.79 18.21             137.01          
+Hermes Helper (Renderer)           10770  244.14    91.76  2.47    2.47               231.43  0.00              89.48           
+Hermes Helper                      10695  150.30    62.47  0.00    0.00               304.57  0.00              70.90           
+NewsToday2                         17445  6.81      84.01  0.00    0.00               1.23    0.00              36.37           
+runningboardd                      429    19.97     23.15  0.00    0.00               3.09    0.00              18.74           
+usernoted                          676    63.99     86.87  0.00    0.00               0.93    0.00              18.65           
+corespotlightd                     689    55.43     64.23  0.00    0.00               0.31    0.00              15.10           
+python3.14                         9620   85.60     77.14  59.86   2.16               109.55  0.00              14.57           
+SimRenderServer                    74327  4.42      2.18   0.00    0.00               0.62    0.00              8.79            
+SpringBoard                        74334  15.54     78.22  0.00    0.00               67.27   0.00              8.53            
+SpringBoard                        38874  15.54     79.57  0.00    0.00               66.65   0.00              8.50            
+SpringBoard                        63031  15.60     79.77  0.00    0.00               66.96   0.00              7.93            
+spotlightknowledged.updater        13346  39.42     57.78  0.00    0.00               0.00    0.00              7.16            
+SimRenderServer                    63023  3.41      2.66   0.00    0.00               0.62    0.00              6.70            
+SimRenderServer                    38858  3.24      2.82   0.00    0.00               0.62    0.00              6.11            
+SimMetalHost                       74329  7.02      2.10   0.00    0.00               0.93    0.00              5.92            
+iStat Menus Menubar                1144   14.37     86.25  0.00    0.00               3.09    0.00              5.18            
+coreduetd                          58823  19.91     63.94  0.00    0.00               0.00    0.00              4.49            
+powermetrics                       81905  22.61     18.29  0.00    0.00               0.31    0.00              4.13            
+powermetrics                       1240   19.61     4.06   0.00    0.00               0.62    0.00              3.91            
+SimMetalHost                       63026  5.85      1.99   0.00    0.00               0.62    0.00              3.77            
+com.apple.WebKit.WebContent        9043   41.05     91.77  0.31    0.00               78.07   0.00              3.76            
+SimMetalHost                       38869  5.26      2.52   0.00    0.00               0.62    0.00              3.36            
+WhatsApp                           72361  29.16     82.80  0.00    0.00               311.05  0.00              2.43            
+powermetrics                       1241   17.61     3.79   0.00    0.00               0.62    0.00              2.24            
+dasd                               404    13.49     79.57  0.00    0.00               0.00    0.00              1.92            
+chronod                            762    4.82      77.09  0.00    0.00               1.85    0.00              1.77            
+Safari                             72412  20.46     64.67  0.00    0.00               310.43  0.31              1.69            
+launchd_sim                        63028  1.25      30.51  0.00    0.00               0.62    0.00              1.48            
+io.tailscale.ipn.macsys.network-   16795  13.81     32.77  282.04  0.00               284.51  0.00              1.45            
+launchd_sim                        38871  1.23      31.21  0.00    0.00               0.62    0.00              1.41            
+com.apple.DriverKit-AppleBCMWLAN   572    16.47     62.07  0.00    0.00               103.68  0.00              1.20            
+mds_stores                         502    5.43      68.09  0.00    0.00               0.00    0.00              1.13            
+backboardd                         74355  0.58      49.79  0.00    0.00               0.62    0.00              1.11            
+backboardd                         63052  0.51      50.40  0.00    0.00               0.62    0.00              1.08            
+backboardd                         38895  0.50      50.62  0.00    0.00               0.31    0.00              1.05            
+backgroundtaskmanagementd          527    5.26      60.75  0.00    0.00               0.31    0.00              1.04            
+diagnosticd                        38916  1.49      42.32  0.00    0.00               0.00    0.00              1.00            
+StatusKitAgent                     38392  7.27      52.68  0.00    0.00               0.00    0.00              0.99            
+fseventsd                          355    6.96      21.58  0.00    0.00               8.95    0.00              0.89            
+Hermes                             10687  3.59      57.56  4.94    0.00               9.87    0.00              0.87            
+mds                                380    5.12      48.08  0.00    0.00               5.25    0.00              0.87            
+logd                               63032  0.91      21.56  0.00    0.00               0.00    0.00              0.86            
+com.bjango.istatmenus.daemon       549    2.23      53.14  0.00    0.00               6.79    0.00              0.82            
+locationd                          400    2.71      80.18  0.00    0.00               1.85    0.00              0.82            
+launchd_sim                        74331  0.66      29.78  0.00    0.00               0.31    0.00              0.78            
+notifyd                            418    5.51      34.66  0.00    0.00               0.00    0.00              0.77            
+DropboxFileProvider                93848  5.19      29.00  0.00    0.00               2.78    0.00              0.76            
+logd                               38875  0.92      21.75  0.00    0.00               0.00    0.00              0.73            
+wdavdaemon                         87892  6.88      16.53  7.41    0.00               8.64    0.00              0.67            
+airportd                           492    5.42      59.33  0.00    0.00               1.85    0.00              0.61            
+NotificationCenter                 825    4.46      73.81  0.00    0.00               1.23    0.00              0.53            
+suggestd                           38389  3.29      68.91  0.00    0.00               0.62    0.00              0.47            
+BiomeAgent                         38415  4.83      59.50  0.00    0.00               0.00    0.00              0.47            
+ControlCenter                      661    5.17      67.63  0.00    0.00               1.23    0.00              0.47            
+launchd                            1      4.51      69.48  0.00    0.00               0.00    0.00              0.46            
+logd                               350    4.37      61.96  0.00    0.00               0.00    0.00              0.45            
+com.apple.WebKit.Networking        72427  3.44      86.01  0.00    0.00               9.57    0.00              0.44            
+logd                               74335  0.25      23.18  0.00    0.00               0.00    0.00              0.40            
+bluetoothd                         37796  4.49      76.31  0.00    0.00               0.62    0.00              0.37            
+DockFolderViewService              74817  1.06      85.98  0.00    0.00               0.00    0.00              0.36            
+com.apple.CodeSigningHelper        38555  1.75      21.04  0.00    0.00               0.00    0.00              0.32            
+clocksyncd                         481    2.99      49.69  0.00    0.00               0.00    0.00              0.24            
+cfprefsd                           89402  1.40      50.94  0.00    0.00               0.31    0.00              0.22            
+sharingd                           707    2.34      79.11  0.00    0.00               0.31    0.00              0.22            
+analyticsd                         465    1.22      49.19  0.00    0.00               0.00    0.00              0.22            
+diagnosticd                        38578  0.17      36.64  0.00    0.00               0.00    0.00              0.22            
+diskarbitrationd                   383    0.37      70.00  0.00    0.00               0.00    0.00              0.22            
+Dropbox                            93845  1.81      66.24  0.31    0.00               4.32    0.00              0.21            
+mDNSResponder                      482    3.14      72.19  8.95    0.31               16.05   0.00              0.21            
+diagnosticd                        38541  0.37      33.91  0.00    0.00               0.00    0.00              0.20            
+contextstored                      390    1.35      59.03  0.00    0.00               0.00    0.00              0.20            
+gamepolicyd                        565    0.58      61.33  0.00    0.00               1.23    0.00              0.19            
+corebrightnessd                    420    1.55      55.23  0.00    0.00               0.93    0.00              0.19            
+UserEventAgent                     613    1.00      81.20  0.00    0.00               0.00    0.00              0.18            
+nearbyd                            807    1.80      62.18  0.00    0.00               1.23    0.00              0.18            
+searchpartyd                       543    0.79      76.42  0.00    0.00               0.00    0.00              0.18            
+sysextd                            38509  1.04      66.84  0.00    0.00               0.00    0.00              0.18            
+rapportd                           641    1.63      86.50  0.00    0.00               0.00    0.00              0.17            
+com.apple.WebKit.GPU               24290  2.40      79.39  0.00    0.00               13.89   0.00              0.17            
+com.apple.WebKit.WebContent        14635  2.19      88.58  0.00    0.00               8.64    0.00              0.17            
+containermanagerd                  38501  0.83      59.61  0.00    0.00               0.00    0.00              0.16            
+diagnosticd                        81050  0.84      66.07  0.00    0.00               0.00    0.00              0.15            
+identityservicesd                  702    1.85      51.54  0.00    0.00               0.62    0.00              0.15            
+biomed                             38487  1.05      62.74  0.00    0.00               0.00    0.00              0.14            
+BetterDisplay                      74966  0.95      63.64  0.00    0.00               2.16    0.00              0.14            
+cfprefsd                           89424  0.87      42.57  0.00    0.00               0.31    0.00              0.13            
+notifyd                            63069  0.28      40.44  0.00    0.00               0.00    0.00              0.11            
+trustd                             38568  0.84      83.99  0.00    0.00               0.00    0.00              0.11            
+MenuBarAgent                       649    0.84      81.90  0.00    0.00               0.00    0.00              0.11            
+imagent                            726    1.04      66.08  0.00    0.00               1.54    0.00              0.10            
+cfprefsd                           427    0.47      48.20  0.00    0.00               0.00    0.00              0.09            
+PerfPowerServices                  38465  0.65      74.31  0.00    0.00               0.31    0.00              0.09            
+notifyd                            38912  0.28      37.36  0.00    0.00               0.00    0.00              0.09            
+cfprefsd                           89373  0.84      31.54  0.00    0.00               0.00    0.00              0.08            
+WiFiAgent                          822    1.00      75.58  0.00    0.00               0.00    0.00              0.08            
+symptomsd                          493    0.55      61.78  0.00    0.00               0.00    0.00              0.08            
+systemstatusd                      38491  0.31      78.67  0.00    0.00               0.00    0.00              0.08            
+hybridsearchd                      96748  1.34      56.22  0.00    0.00               0.00    0.00              0.08            
+com.apple.WebKit.WebContent.Enha   21864  0.73      71.64  0.00    0.00               6.17    0.00              0.07            
+Messages                           652    0.66      66.92  0.00    0.00               0.00    0.00              0.07            
+powerd                             366    0.22      41.82  0.00    0.00               0.31    0.00              0.06            
+Mail                               35130  0.79      71.57  0.00    0.00               9.57    0.00              0.06            
+UIKitSystem                        797    0.40      63.46  0.00    0.00               1.54    0.00              0.05            
+omh-menubar                        63025  0.58      46.49  0.00    0.00               0.62    0.00              0.05            
+wdavdaemon_enterprise              87986  0.32      39.52  0.00    0.00               0.31    0.00              0.05            
+notifyd                            74372  0.06      33.30  0.00    0.00               0.00    0.00              0.05            
+com.apple.WebKit.WebContent.Enha   21805  0.69      70.99  0.00    0.00               6.17    0.00              0.05            
+Xcode Service                      1337   0.32      56.13  0.00    0.00               0.31    0.00              0.04            
+fileproviderd                      679    0.46      54.34  0.00    0.00               3.70    0.00              0.04            
+AXVisualSupportAgent               647    0.59      70.96  0.00    0.00               10.18   0.00              0.03            
+configd                            364    0.52      42.17  0.00    0.00               0.31    0.00              0.03            
+opendirectoryd                     392    0.28      47.47  0.00    0.00               0.00    0.00              0.03            
+UserEventAgent                     353    0.36      63.94  0.00    0.00               0.00    0.00              0.03            
+duetexpertd                        38570  0.30      53.91  0.00    0.00               0.00    0.00              0.03            
+Hermes Helper                      10696  0.26      59.14  0.00    0.00               0.93    0.00              0.03            
+distnoted                          606    0.57      78.84  0.00    0.00               0.00    0.00              0.03            
+coreauthd                          744    0.19      40.00  0.00    0.00               0.00    0.00              0.03            
+Tailscale                          17673  0.35      79.71  0.00    0.00               0.00    0.00              0.03            
+amsengagementd                     76711  0.58      21.24  0.00    0.00               0.31    0.00              0.02            
+wifip2pd                           35311  0.33      36.35  0.00    0.00               0.00    0.00              0.02            
+MercuryPosterExtension             74832  0.28      45.39  0.00    0.00               4.63    0.00              0.02            
+distnoted                          408    0.31      45.90  0.00    0.00               0.00    0.00              0.02            
+locationd                          63055  0.25      41.39  0.00    0.00               1.54    0.00              0.02            
+WirelessRadioManagerd              38516  0.32      48.54  0.00    0.00               0.00    0.00              0.02            
+SafariBookmarksSyncAgent           51362  0.06      43.49  0.00    0.00               0.31    0.00              0.02            
+thermalmonitord                    389    0.24      44.82  0.00    0.00               1.23    0.00              0.01            
+lsd                                630    0.06      60.16  0.00    0.00               0.00    0.00              0.01            
+MercuryPosterExtension             77188  0.18      57.96  0.00    0.00               4.32    0.00              0.01            
+nsurlsessiond                      38919  0.07      36.71  0.00    0.00               0.31    0.00              0.01            
+MercuryPosterExtension             63467  0.17      57.33  0.00    0.00               4.32    0.00              0.01            
+lockoutagent                       759    0.16      37.18  0.00    0.00               0.93    0.00              0.01            
+remotepairingd                     1344   0.17      90.91  0.00    0.00               0.00    0.00              0.01            
+cameracaptured                     593    0.11      37.45  0.00    0.00               2.16    0.00              0.01            
+Signal                             17177  0.23      66.60  0.31    0.00               1.23    0.00              0.01            
+locationd                          74358  0.13      37.29  0.00    0.00               1.23    0.00              0.01            
+locationd                          38898  0.13      39.88  0.00    0.00               1.23    0.00              0.01            
+com.apple.MobileAsset.DownloadSe   63279  0.07      29.74  0.00    0.00               0.31    0.00              0.01            
+homed                              809    0.08      28.22  0.00    0.00               0.00    0.00              0.01            
+Siri AI                            691    0.06      35.77  0.00    0.00               0.31    0.00              0.01            
+photoanalysisd                     25308  0.08      36.82  0.00    0.00               0.31    0.00              0.01            
+com.apple.CoreSimulator.CoreSimu   1340   0.05      9.50   0.00    0.00               0.31    0.00              0.01            
+WindowManager                      616    0.06      37.16  0.00    0.00               0.00    0.00              0.01            
+UsageTrackingAgent                 16424  0.03      20.22  0.00    0.00               0.00    0.00              0.01            
+pboard                             625    0.05      33.59  0.00    0.00               0.00    0.00              0.01            
+translationd                       21346  0.06      38.63  0.00    0.00               0.00    0.00              0.01            
+WidgetRenderer_Activities          81543  0.05      28.75  0.00    0.00               0.00    0.00              0.01            
+filecoordinationd                  704    0.05      70.05  0.00    0.00               0.31    0.00              0.01            
+stickersd                          61195  0.03      27.26  0.00    0.00               0.31    0.00              0.01            
+nsurlsessiond                      63086  0.03      22.95  0.00    0.00               0.31    0.00              0.01            
+maild                              40307  0.03      21.45  0.00    0.00               0.00    0.00              0.01            
+assistantd                         38572  0.07      26.76  0.00    0.00               0.00    0.00              0.01            
+wdavdaemon_unprivileged            81859  0.08      22.17  0.00    0.00               0.62    0.00              0.01            
+UniversalControl                   884    0.05      36.62  0.00    0.00               0.00    0.00              0.01            
+donotdisturbd                      38439  0.03      26.15  0.00    0.00               0.00    0.00              0.01            
+coreauthd                          587    0.04      39.17  0.00    0.00               0.00    0.00              0.01            
+peopled                            1508   0.04      40.47  0.00    0.00               0.00    0.00              0.01            
+node                               81596  0.05      67.31  0.62    0.00               1.23    0.00              0.01            
+knowledge-agent                    834    0.02      25.70  0.00    0.00               0.00    0.00              0.01            
+proactived                         64109  0.02      25.93  0.00    0.00               0.00    0.00              0.01            
+generativeexperiencesd             13424  0.06      32.91  0.00    0.00               0.00    0.00              0.01            
+siriactionsd                       16771  0.06      31.31  0.00    0.00               0.00    0.00              0.00            
+textcomposerd                      61020  0.02      26.77  0.00    0.00               0.00    0.00              0.00            
+mlhostd                            14863  0.02      29.26  0.00    0.00               0.00    0.00              0.00            
+GeneralMapsWidget                  53305  0.05      43.62  0.00    0.00               0.31    0.00              0.00            
+appleaccountd                      24976  0.04      25.67  0.00    0.00               0.00    0.00              0.00            
+mobileassetd                       38951  0.06      29.92  0.00    0.00               0.62    0.00              0.00            
+SimMetalHost                       74328  0.03      23.05  0.00    0.00               0.62    0.00              0.00            
+textunderstandingd                 90435  0.05      37.15  0.00    0.00               0.00    0.00              0.00            
+feedbackd                          81002  0.04      39.41  0.00    0.00               0.00    0.00              0.00            
+Signal Helper (Renderer)           17186  0.11      56.43  0.00    0.00               0.00    0.00              0.00            
+axassetsd                          81690  0.04      56.19  0.00    0.00               0.31    0.00              0.00            
+linkd                              55951  0.02      30.05  0.00    0.00               0.00    0.00              0.00            
+cloudd                             38416  0.05      31.59  0.00    0.00               0.31    0.00              0.00            
+modelmanagerd                      645    0.02      29.23  0.00    0.00               0.00    0.00              0.00            
+mobileassetd                       16280  0.02      31.05  0.00    0.00               0.00    0.00              0.00            
+biomesyncd                         81749  0.01      29.88  0.00    0.00               0.00    0.00              0.00            
+fontservicesd                      16377  0.03      25.40  0.00    0.00               0.31    0.00              0.00            
+fontservicesd                      38785  0.02      22.14  0.00    0.00               0.31    0.00              0.00            
+parsecd                            31515  0.06      16.59  0.00    0.00               0.31    0.00              0.00            
+ContextStoreAgent                  38573  0.01      32.46  0.00    0.00               0.00    0.00              0.00            
+SimMetalHost                       63027  0.04      23.54  0.00    0.00               0.62    0.00              0.00            
+gamecontrollerd                    55389  0.04      38.04  0.00    0.00               0.31    0.00              0.00            
+siriinferenced                     85080  0.01      34.23  0.00    0.00               0.00    0.00              0.00            
+iStat Menus Helper                 1136   0.04      14.14  0.00    0.00               0.31    0.00              0.00            
+ModelCatalogAgent                  96749  0.01      34.63  0.00    0.00               0.00    0.00              0.00            
+mDNSResponderHelper                498    0.04      31.15  0.00    0.00               0.93    0.00              0.00            
+itunesstored                       74313  0.02      31.09  0.00    0.00               0.31    0.00              0.00            
+replicatord                        34375  0.03      20.10  0.00    0.00               0.00    0.00              0.00            
+Signal Helper                      17182  0.08      61.42  0.00    0.00               0.62    0.00              0.00            
+UserEventAgent                     38873  0.03      29.13  0.00    0.00               0.31    0.00              0.00            
+NewsTodayIntents                   31969  0.08      19.01  0.00    0.00               0.31    0.00              0.00            
+UserEventAgent                     74333  0.03      32.98  0.00    0.00               0.31    0.00              0.00            
+Hermes Helper                      14168  0.03      80.76  0.00    0.00               0.31    0.00              0.00            
+appstoreagent                      44410  0.02      54.00  0.00    0.00               0.31    0.00              0.00            
+BTLEServer                         34338  0.01      17.16  0.00    0.00               0.31    0.00              0.00            
+fontservicesd                      89769  0.02      27.43  0.00    0.00               0.31    0.00              0.00            
+WeatherMenu                        1143   0.02      27.77  0.00    0.00               0.31    0.00              0.00            
+audioanalyticsd                    41942  0.05      32.71  0.00    0.00               0.31    0.00              0.00            
+remindd                            6560   0.01      33.27  0.00    0.00               0.31    0.00              0.00            
+UserEventAgent                     63030  0.01      33.67  0.00    0.00               0.31    0.00              0.00            
+mobileassetd                       74440  0.01      28.57  0.00    0.00               0.31    0.00              0.00            
+nsurlsessiond                      74400  0.06      24.19  0.00    0.00               0.31    0.00              0.00            
+passd                              885    0.02      51.22  0.00    0.00               0.31    0.00              0.00            
+amsondevicestoraged                20527  0.02      22.97  0.00    0.00               0.31    0.00              0.00            
+promotedcontentd                   57491  0.02      62.76  0.00    0.00               0.31    0.00              0.00            
+SimMetalHost                       38868  0.01      21.86  0.00    0.00               0.31    0.00              0.00            
+icloudmailagent                    16570  0.01      52.96  0.00    0.00               0.31    0.00              0.00            
+QuickLookUIService                 20387  0.01      22.25  0.00    0.00               0.31    0.00              0.00            
+fitcored                           81034  0.03      39.17  0.00    0.00               0.62    0.00              0.00            
+SimStreamProcessorService          75181  0.01      27.55  0.00    0.00               0.31    0.00              0.00            
+mobileassetd                       63143  0.01      30.47  0.00    0.00               0.31    0.00              0.00            
+secd                               38575  0.03      40.85  0.00    0.00               0.00    0.00              0.00            
+cfprefsd                           89423  0.02      23.38  0.00    0.00               0.62    0.00              0.00            
+distnoted                          516    0.04      32.68  0.00    0.00               0.00    0.00              0.00            
+distnoted                          522    0.04      34.83  0.00    0.00               0.00    0.00              0.00            
+axassetsd                          63040  0.05      51.29  0.00    0.00               0.31    0.00              0.00            
+axassetsd                          41368  0.04      62.13  0.00    0.00               0.31    0.00              0.00            
+itunesstored                       63391  0.01      28.12  0.00    0.00               0.31    0.00              0.00            
+distnoted                          1559   0.04      34.29  0.00    0.00               0.00    0.00              0.00            
+containermanagerd_system           38484  0.01      62.80  0.00    0.00               0.00    0.00              0.00            
+loginwindow                        428    0.01      32.26  0.00    0.00               0.31    0.00              0.00            
+Dropbox Helper (GPU)               93886  0.02      15.16  0.00    0.00               0.31    0.00              0.00            
+SimMetalHost                       38870  0.02      19.69  0.00    0.00               0.31    0.00              0.00            
+distnoted                          570    0.04      37.26  0.00    0.00               0.00    0.00              0.00            
+passd                              38903  0.02      63.87  0.00    0.00               0.31    0.00              0.00            
+universalAccessAuthWarn            1326   0.03      17.78  0.00    0.00               0.31    0.00              0.00            
+axassetsd                          38883  0.04      51.73  0.00    0.00               0.31    0.00              0.00            
+ThemeWidgetControlViewService      66285  0.01      34.92  0.00    0.00               0.31    0.00              0.00            
+ChatGPTHelper                      1134   0.02      31.67  0.00    0.00               0.93    0.00              0.00            
+distnoted                          1166   0.03      37.27  0.00    0.00               0.00    0.00              0.00            
+distnoted                          576    0.03      36.62  0.00    0.00               0.00    0.00              0.00            
+Signal Helper                      17198  0.05      78.17  0.00    0.00               0.31    0.00              0.00            
+distnoted                          1238   0.04      35.94  0.00    0.00               0.00    0.00              0.00            
+distnoted                          520    0.03      34.69  0.00    0.00               0.00    0.00              0.00            
+nsurlsessiond                      64696  0.04      14.63  0.00    0.00               0.31    0.00              0.00            
+distnoted                          12238  0.03      34.75  0.00    0.00               0.00    0.00              0.00            
+itunesstored                       74747  0.04      30.64  0.00    0.00               0.31    0.00              0.00            
+distnoted                          530    0.03      35.25  0.00    0.00               0.00    0.00              0.00            
+distnoted                          585    0.03      36.93  0.00    0.00               0.00    0.00              0.00            
+com.apple.WebKit.GPU               35135  0.01      24.18  0.00    0.00               0.31    0.00              0.00            
+systemstats                        360    0.01      29.43  0.00    0.00               0.31    0.00              0.00            
+distnoted                          7517   0.03      36.00  0.00    0.00               0.00    0.00              0.00            
+distnoted                          75388  0.03      34.91  0.00    0.00               0.00    0.00              0.00            
+CharacterPalette                   18527  0.02      25.95  0.00    0.00               0.31    0.00              0.00            
+distnoted                          1065   0.03      38.92  0.00    0.00               0.00    0.00              0.00            
+remindd                            77889  0.01      49.08  0.00    0.00               0.31    0.00              0.00            
+iconservicesagent                  21635  0.01      22.41  0.00    0.00               0.31    0.00              0.00            
+distnoted                          734    0.03      36.70  0.00    0.00               0.00    0.00              0.00            
+distnoted                          558    0.03      38.21  0.00    0.00               0.00    0.00              0.00            
+distnoted                          629    0.03      37.51  0.00    0.00               0.00    0.00              0.00            
+amsaccountsd                       34546  0.01      21.71  0.00    0.00               0.31    0.00              0.00            
+distnoted                          979    0.03      40.53  0.00    0.00               0.00    0.00              0.00            
+distnoted                          912    0.03      40.70  0.00    0.00               0.00    0.00              0.00            
+QuickLookUIService                 1035   0.02      22.30  0.00    0.00               0.31    0.00              0.00            
+naturallanguaged                   66176  0.01      26.37  0.00    0.00               0.31    0.00              0.00            
+PeerPaymentMessagesExtension       45414  0.02      35.38  0.00    0.00               0.31    0.00              0.00            
+coreautha                          54232  0.02      28.59  0.00    0.00               0.31    0.00              0.00            
+SimMetalHost                       63024  0.02      26.38  0.00    0.00               0.31    0.00              0.00            
+com.apple.Safari.SafeBrowsing.Se   1115   0.03      58.60  0.00    0.00               0.31    0.00              0.00            
+Dock                               660    0.02      17.13  0.00    0.00               0.31    0.00              0.00            
+avconferenced                      849    0.02      23.44  0.00    0.00               0.31    0.00              0.00            
+mediaanalysisd                     26702  0.01      21.63  0.00    0.00               0.31    0.00              0.00            
+Terminal                           19729  0.02      26.28  0.00    0.00               0.31    0.00              0.00            
+com.apple.WebKit.GPU               95263  0.02      24.20  0.00    0.00               0.31    0.00              0.00            
+replayd                            62535  0.02      25.12  0.00    0.00               0.31    0.00              0.00            
+SimMetalHost                       74330  0.02      15.84  0.00    0.00               0.31    0.00              0.00            
+com.apple.cmio.registerassistant   421    0.02      22.91  0.00    0.00               0.31    0.00              0.00            
+Dropbox Helper                     93887  0.02      71.06  0.00    0.00               0.31    0.00              0.00            
+ALL_TASKS                          -2     2205.36   65.87  1361.44 5.24               5191.86 18.51             2477.43         
+
+
+**** Battery and backlight usage ****
+
+Battery: percent_charge: 100
+
+
+**** Network activity ****
+
+out: 129.57 packets/s, 12403.82 bytes/s
+in:  137.29 packets/s, 30585.04 bytes/s
+
+
+**** Disk activity ****
+
+read: 556.55 ops/s 18598.30 KBytes/s
+write: 14.19 ops/s 339.92 KBytes/s
+
+****  Interrupt distribution ****
+
+CPU 0:
+	Total IRQ: 5165.64 interrupts/sec
+	|-> IPI: 3045.58 interrupts/sec
+	|-> TIMER: 845.93 interrupts/sec
+CPU 1:
+	Total IRQ: 4137.38 interrupts/sec
+	|-> IPI: 2832.71 interrupts/sec
+	|-> TIMER: 760.47 interrupts/sec
+CPU 2:
+	Total IRQ: 3261.53 interrupts/sec
+	|-> IPI: 2320.28 interrupts/sec
+	|-> TIMER: 722.21 interrupts/sec
+CPU 3:
+	Total IRQ: 2426.10 interrupts/sec
+	|-> IPI: 1778.54 interrupts/sec
+	|-> TIMER: 562.72 interrupts/sec
+CPU 4:
+	Total IRQ: 112.30 interrupts/sec
+	|-> IPI: 89.78 interrupts/sec
+	|-> TIMER: 4.94 interrupts/sec
+CPU 5:
+	Total IRQ: 47.20 interrupts/sec
+	|-> IPI: 45.04 interrupts/sec
+	|-> TIMER: 2.78 interrupts/sec
+CPU 6:
+	Total IRQ: 32.08 interrupts/sec
+	|-> IPI: 35.17 interrupts/sec
+	|-> TIMER: 1.54 interrupts/sec
+CPU 7:
+	Total IRQ: 18.82 interrupts/sec
+	|-> IPI: 22.52 interrupts/sec
+	|-> TIMER: 0.62 interrupts/sec
+CPU 8:
+	Total IRQ: 13.88 interrupts/sec
+	|-> IPI: 18.20 interrupts/sec
+	|-> TIMER: 0.31 interrupts/sec
+CPU 9:
+	Total IRQ: 1467.87 interrupts/sec
+	|-> IPI: 1174.18 interrupts/sec
+	|-> TIMER: 192.82 interrupts/sec
+CPU 10:
+	Total IRQ: 1554.56 interrupts/sec
+	|-> IPI: 1245.13 interrupts/sec
+	|-> TIMER: 233.85 interrupts/sec
+CPU 11:
+	Total IRQ: 1325.04 interrupts/sec
+	|-> IPI: 1114.94 interrupts/sec
+	|-> TIMER: 165.36 interrupts/sec
+CPU 12:
+	Total IRQ: 825.56 interrupts/sec
+	|-> IPI: 657.12 interrupts/sec
+	|-> TIMER: 147.47 interrupts/sec
+CPU 13:
+	Total IRQ: 711.42 interrupts/sec
+	|-> IPI: 574.75 interrupts/sec
+	|-> TIMER: 101.81 interrupts/sec
+
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 1877 MHz
+E-Cluster HW active residency:  78.42% (1020 MHz:  26% 1404 MHz: 3.8% 1788 MHz: 5.0% 2112 MHz: 6.9% 2352 MHz:  12% 2532 MHz: 7.7% 2592 MHz:  17%)
+E-Cluster idle residency:  21.58%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 1908 MHz
+CPU 0 active residency:  48.54% (1020 MHz:  15% 1404 MHz: 2.7% 1788 MHz: 3.1% 2112 MHz: 4.5% 2352 MHz: 8.0% 2532 MHz: 4.9% 2592 MHz:  11%)
+CPU 0 idle residency:  51.46%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 1933 MHz
+CPU 1 active residency:  46.48% (1020 MHz:  13% 1404 MHz: 2.5% 1788 MHz: 3.1% 2112 MHz: 4.2% 2352 MHz: 8.1% 2532 MHz: 5.1% 2592 MHz:  10%)
+CPU 1 idle residency:  53.52%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 1948 MHz
+CPU 2 active residency:  35.35% (1020 MHz: 9.7% 1404 MHz: 2.0% 1788 MHz: 2.4% 2112 MHz: 3.2% 2352 MHz: 5.8% 2532 MHz: 3.6% 2592 MHz: 8.7%)
+CPU 2 idle residency:  64.65%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 1936 MHz
+CPU 3 active residency:  30.27% (1020 MHz: 8.3% 1404 MHz: 2.3% 1788 MHz: 1.8% 2112 MHz: 2.7% 2352 MHz: 5.0% 2532 MHz: 3.0% 2592 MHz: 7.2%)
+CPU 3 idle residency:  69.73%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 15%
+P0-Cluster HW active frequency: 2695 MHz
+P0-Cluster HW active residency:   8.57% (1260 MHz: 3.2% 1512 MHz: .21% 1800 MHz: .35% 2088 MHz: .23% 2352 MHz: .33% 2616 MHz: .26% 2868 MHz: .06% 3096 MHz: .29% 3300 MHz: .17% 3468 MHz: .22% 3624 MHz: .06% 3756 MHz: .08% 3852 MHz: .11% 3924 MHz: .04% 3996 MHz: .38% 4044 MHz: .72% 4104 MHz: .01% 4416 MHz: .60% 4512 MHz: 1.2%)
+P0-Cluster idle residency:   6.58%
+P0-Cluster down residency:  84.85%
+CPU 4 frequency: 0 MHz
+CPU 4 active residency:   0.00% (1260 MHz:   0% 1512 MHz:   0% 1800 MHz:   0% 2088 MHz:   0% 2352 MHz:   0% 2616 MHz:   0% 2868 MHz:   0% 3096 MHz:   0% 3300 MHz:   0% 3468 MHz:   0% 3624 MHz:   0% 3756 MHz:   0% 3852 MHz:   0% 3924 MHz:   0% 3996 MHz:   0% 4044 MHz:   0% 4104 MHz:   0% 4416 MHz:   0% 4512 MHz:   0%)
+CPU 4 idle residency:  11.45%
+CPU 4 down residency:  88.55%
+CPU 5 frequency: 0 MHz
+CPU 5 active residency:   0.00% (1260 MHz:   0% 1512 MHz:   0% 1800 MHz:   0% 2088 MHz:   0% 2352 MHz:   0% 2616 MHz:   0% 2868 MHz:   0% 3096 MHz:   0% 3300 MHz:   0% 3468 MHz:   0% 3624 MHz:   0% 3756 MHz:   0% 3852 MHz:   0% 3924 MHz:   0% 3996 MHz:   0% 4044 MHz:   0% 4104 MHz:   0% 4416 MHz:   0% 4512 MHz:   0%)
+CPU 5 idle residency:  13.63%
+CPU 5 down residency:  86.37%
+CPU 6 frequency: 0 MHz
+CPU 6 active residency:   0.00% (1260 MHz:   0% 1512 MHz:   0% 1800 MHz:   0% 2088 MHz:   0% 2352 MHz:   0% 2616 MHz:   0% 2868 MHz:   0% 3096 MHz:   0% 3300 MHz:   0% 3468 MHz:   0% 3624 MHz:   0% 3756 MHz:   0% 3852 MHz:   0% 3924 MHz:   0% 3996 MHz:   0% 4044 MHz:   0% 4104 MHz:   0% 4416 MHz:   0% 4512 MHz:   0%)
+CPU 6 idle residency:  14.41%
+CPU 6 down residency:  85.59%
+CPU 7 frequency: 0 MHz
+CPU 7 active residency:   0.00% (1260 MHz:   0% 1512 MHz:   0% 1800 MHz:   0% 2088 MHz:   0% 2352 MHz:   0% 2616 MHz:   0% 2868 MHz:   0% 3096 MHz:   0% 3300 MHz:   0% 3468 MHz:   0% 3624 MHz:   0% 3756 MHz:   0% 3852 MHz:   0% 3924 MHz:   0% 3996 MHz:   0% 4044 MHz:   0% 4104 MHz:   0% 4416 MHz:   0% 4512 MHz:   0%)
+CPU 7 idle residency:  14.93%
+CPU 7 down residency:  85.07%
+CPU 8 frequency: 0 MHz
+CPU 8 active residency:   0.00% (1260 MHz:   0% 1512 MHz:   0% 1800 MHz:   0% 2088 MHz:   0% 2352 MHz:   0% 2616 MHz:   0% 2868 MHz:   0% 3096 MHz:   0% 3300 MHz:   0% 3468 MHz:   0% 3624 MHz:   0% 3756 MHz:   0% 3852 MHz:   0% 3924 MHz:   0% 3996 MHz:   0% 4044 MHz:   0% 4104 MHz:   0% 4416 MHz:   0% 4512 MHz:   0%)
+CPU 8 idle residency:  14.91%
+CPU 8 down residency:  85.09%
+
+P1-Cluster HW active frequency: 2929 MHz
+P1-Cluster HW active residency:  65.27% (1260 MHz:  15% 1512 MHz: 7.4% 1800 MHz: 1.4% 2088 MHz: .96% 2352 MHz: 2.8% 2616 MHz: 2.1% 2868 MHz: 1.9% 3096 MHz: .45% 3300 MHz: 1.0% 3468 MHz: 1.5% 3624 MHz: 1.3% 3756 MHz: 1.8% 3852 MHz: 2.5% 3924 MHz: 5.1% 3996 MHz: 1.7% 4044 MHz: 1.3% 4104 MHz: 1.2% 4416 MHz: 3.9% 4512 MHz:  12%)
+P1-Cluster idle residency:  34.73%
+P1-Cluster down residency:   0.00%
+CPU 9 frequency: 3391 MHz
+CPU 9 active residency:  20.15% (1260 MHz: .48% 1512 MHz: 3.6% 1800 MHz: .66% 2088 MHz: .20% 2352 MHz: .99% 2616 MHz: .76% 2868 MHz: .45% 3096 MHz: .08% 3300 MHz: .36% 3468 MHz: .66% 3624 MHz: .38% 3756 MHz: .76% 3852 MHz: 1.1% 3924 MHz: .53% 3996 MHz: .31% 4044 MHz: .28% 4104 MHz: .49% 4416 MHz: .59% 4512 MHz: 7.5%)
+CPU 9 idle residency:  79.85%
+CPU 9 down residency:   0.00%
+CPU 10 frequency: 3342 MHz
+CPU 10 active residency:  14.74% (1260 MHz: .37% 1512 MHz: 2.5% 1800 MHz: .31% 2088 MHz: .18% 2352 MHz: .53% 2616 MHz: .60% 2868 MHz: .66% 3096 MHz: .11% 3300 MHz: .33% 3468 MHz: .50% 3624 MHz: .48% 3756 MHz: .63% 3852 MHz: 1.3% 3924 MHz: .67% 3996 MHz: .38% 4044 MHz: .36% 4104 MHz: .38% 4416 MHz: .23% 4512 MHz: 4.2%)
+CPU 10 idle residency:  85.26%
+CPU 10 down residency:   0.00%
+CPU 11 frequency: 3574 MHz
+CPU 11 active residency:  13.65% (1260 MHz: .23% 1512 MHz: 1.5% 1800 MHz: .12% 2088 MHz: .09% 2352 MHz: .53% 2616 MHz: .75% 2868 MHz: .27% 3096 MHz: .12% 3300 MHz: .30% 3468 MHz: .41% 3624 MHz: .55% 3756 MHz: .82% 3852 MHz: 1.3% 3924 MHz: .66% 3996 MHz: .37% 4044 MHz: .41% 4104 MHz: .57% 4416 MHz: .19% 4512 MHz: 4.4%)
+CPU 11 idle residency:  86.35%
+CPU 11 down residency:   0.00%
+CPU 12 frequency: 3790 MHz
+CPU 12 active residency:   9.65% (1260 MHz: .08% 1512 MHz: .27% 1800 MHz: .12% 2088 MHz: .22% 2352 MHz: .45% 2616 MHz: .35% 2868 MHz: .38% 3096 MHz: .15% 3300 MHz: .16% 3468 MHz: .27% 3624 MHz: .23% 3756 MHz: .20% 3852 MHz: 1.2% 3924 MHz: .59% 3996 MHz: .39% 4044 MHz: .31% 4104 MHz: .52% 4416 MHz: .63% 4512 MHz: 3.2%)
+CPU 12 idle residency:  90.35%
+CPU 12 down residency:   0.00%
+CPU 13 frequency: 3937 MHz
+CPU 13 active residency:  11.13% (1260 MHz: .11% 1512 MHz: .16% 1800 MHz: .02% 2088 MHz: .23% 2352 MHz: .58% 2616 MHz: .24% 2868 MHz: .45% 3096 MHz: .17% 3300 MHz: .16% 3468 MHz: .30% 3624 MHz: .22% 3756 MHz: .25% 3852 MHz: .85% 3924 MHz: .43% 3996 MHz: .27% 4044 MHz: .35% 4104 MHz: .40% 4416 MHz: 1.0% 4512 MHz: 4.9%)
+CPU 13 idle residency:  88.87%
+CPU 13 down residency:   0.00%
+
+CPU Power: 2256 mW
+GPU Power: 386 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 2642 mW
+
+**** GPU usage ****
+
+GPU HW active frequency: 338 MHz
+GPU HW active residency:  22.43% (338 MHz:  22% 618 MHz:   0% 796 MHz:   0% 924 MHz:   0% 952 MHz:   0% 1056 MHz:   0% 1062 MHz:   0% 1182 MHz:   0% 1182 MHz:   0% 1312 MHz:   0% 1242 MHz:   0% 1380 MHz:   0% 1326 MHz:   0% 1470 MHz:   0% 1578 MHz:   0%)
+GPU SW requested state: (P1 : 100% P2 :   0% P3 :   0% P4 :   0% P5 :   0% P6 :   0% P7 :   0% P8 :   0% P9 :   0% P10 :   0% P11 :   0% P12 :   0% P13 :   0% P14 :   0% P15 :   0%)
+GPU SW state: (SW_P1 :  22% SW_P2 :   0% SW_P3 :   0% SW_P4 :   0% SW_P5 :   0% SW_P6 :   0% SW_P7 :   0% SW_P8 :   0% SW_P9 :   0% SW_P10 :   0% SW_P11 :   0% SW_P12 :   0% SW_P13 :   0% SW_P14 :   0% SW_P15 :   0%)
+GPU idle residency:  77.57%
+GPU Power: 388 mW
+

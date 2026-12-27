@@ -1,0 +1,130 @@
+name: TaskManagerClone
+# AppStore = sandboxed MAS variant (release semantics + APP_STORE_VARIANT);
+# see docs/APPSTORE-VARIANT.md.
+configs:
+  Debug: debug
+  Release: release
+  AppStore: release
+
+options:
+  defaultConfig: Debug   # project default stays Debug (AppStore is opt-in per command)
+  bundleIdPrefix: com.luis
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    SWIFT_STRICT_CONCURRENCY: minimal
+    MARKETING_VERSION: "1.0.1"
+    CURRENT_PROJECT_VERSION: "4"
+
+targets:
+  TaskManagerClone:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/TaskManagerClone
+      - path: Resources
+        buildPhase: resources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleIconFile: AppIcon
+        CFBundleDisplayName: TaskDeck
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSPrincipalClass: NSApplication
+        # App Store requires a category; utilities matches the listing.
+        # No proprietary crypto at all → export compliance is exempt (false).
+        LSApplicationCategoryType: public.app-category.utilities
+        ITSAppUsesNonExemptEncryption: false
+        NSHighResolutionCapable: true
+        NSHumanReadableCopyright: "© 2026 Forked Penguin. All rights reserved."
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: NO
+        PRODUCT_NAME: TaskDeck
+        PRODUCT_BUNDLE_IDENTIFIER: com.forkedpenguin.TaskDeck
+      configs:
+        # Notarizer rejects get-task-allow; keep Debug injection so the
+        # app-hosted test runner still attaches in Debug.
+        Release:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+        # Mac App Store variant (docs/APPSTORE-VARIANT.md). Release semantics
+        # plus: compile-time feature cuts (APP_STORE_VARIANT) + App Sandbox —
+        # the ONLY entitlement; every reduced feature is a compile gate, not a
+        # sandbox exception. The Developer ID Release config above is untouched
+        # and stays entitlement-free.
+        AppStore:
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) APP_STORE_VARIANT"
+          CODE_SIGN_ENTITLEMENTS: Packaging/AppStore/TaskDeckMAS.entitlements
+          ENABLE_HARDENED_RUNTIME: YES
+          # Automatic signing so -allowProvisioningUpdates can register the
+          # App ID and mint the App Store profile; archive resolves the
+          # Apple Distribution identity itself (Developer ID configs above
+          # keep their Manual + "-" settings untouched).
+          CODE_SIGN_STYLE: Automatic
+          CODE_SIGN_IDENTITY: Apple Development
+          DEVELOPMENT_TEAM: E34J392S7M
+
+  TaskManagerCloneTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - Tests/TaskManagerCloneTests
+    dependencies:
+      - target: TaskManagerClone
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.luis.taskmanagerclone.tests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/TaskDeck.app/Contents/MacOS/TaskDeck"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+
+  TaskManagerCloneUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - Tests/TaskManagerCloneUITests
+    dependencies:
+      - target: TaskManagerClone
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.luis.taskmanagerclone.uitests
+
+schemes:
+  TaskManagerClone:
+    build:
+      targets:
+        TaskManagerClone: all
+        TaskManagerCloneTests: [test]
+        TaskManagerCloneUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      # UITests excluded from the default gate: they need a live GUI session and
+      # fail headless (table-row visibility). Target kept for manual GUI runs;
+      # the headless gate is `make verify` (unit suites + tools/qa-headless.sh).
+      targets:
+        - TaskManagerCloneTests
+
+  # Mac App Store variant (docs/APPSTORE-VARIANT.md). No test action on
+  # purpose: the unit suite guards the Developer ID default-config flags, and
+  # the MAS variant's own gate is tools/qa-mas.sh against the sandboxed build.
+  TaskDeckMAS:
+    build:
+      targets:
+        TaskManagerClone: all
+    run:
+      config: AppStore

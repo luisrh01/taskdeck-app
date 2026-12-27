@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- App Store variant: App Sandbox is the ONLY entitlement. Everything the
+	     sandbox forbids (full process table, nettop/lsof/launchctl spawns) is
+	     cut at COMPILE time via APP_STORE_VARIANT + Capabilities, never widened
+	     with extra entitlements. Evidence: docs/APPSTORE-VARIANT.md.
+	     The Developer ID product remains entitlement-free (docs/RELEASE.md). -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+</dict>
+</plist>

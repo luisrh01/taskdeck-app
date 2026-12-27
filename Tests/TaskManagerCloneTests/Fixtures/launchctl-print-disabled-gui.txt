@@ -1,0 +1,20 @@
+
+	disabled services = {
+		"com.docker.helper" => enabled
+		"com.bjango.istatmenus.agent" => enabled
+		"com.apple.ManagedClientAgent.enrollagent" => disabled
+		"2BUA8C4S2C.com.agilebits.onepassword4-helper" => enabled
+		"com.bjango.istatmenus.status" => enabled
+		"com.ollama.ollama" => enabled
+		"com.apple.Siri.agent" => enabled
+		"com.microsoft.update.agent" => enabled
+		"com.microsoft.OneDriveLauncher" => enabled
+		"com.apple.weather.menu" => enabled
+		"com.forkedpenguin.PublishBranch.gitagent" => enabled
+		"com.apple.FolderActionsDispatcher" => disabled
+		"com.openai.chat-helper" => enabled
+		"com.microsoft.Powerpoint.WindowDocumentResolverBroker" => enabled
+		"com.apple.appleseed.seedusaged.postinstall" => disabled
+		"com.apple.ScriptMenuApp" => disabled
+		"com.microsoft.OneDriveMigrationLauncher" => disabled
+	}

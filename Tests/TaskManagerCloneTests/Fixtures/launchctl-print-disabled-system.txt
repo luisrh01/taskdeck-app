@@ -1,0 +1,24 @@
+
+	disabled services = {
+		"com.apple.screensharing" => enabled
+		"com.apple.CSCSupportd" => disabled
+		"com.apple.ftpd" => disabled
+		"com.apple.mdmclient.daemon.runatboot" => disabled
+		"com.docker.socket" => enabled
+		"fans" => enabled
+		"com.microsoft.fresno" => enabled
+		"org.cups.cupsd" => enabled
+		"com.openssh.sshd" => enabled
+		"com.microsoft.office.licensingV3.helper" => enabled
+		"com.docker.vmnetd" => enabled
+		"com.apple.smbd" => enabled
+		"com.bombich.ccc.helper" => enabled
+		"com.apple.dhcp6d" => enabled
+		"com.apple.bootpd" => disabled
+		"com.microsoft.office.licensingV2.helper" => enabled
+		"com.bjango.istatmenus.daemon" => enabled
+		"com.microsoft.dlp.install_monitor" => enabled
+		"com.microsoft.fresno.uninstall" => enabled
+		"com.apple.ftp-proxy" => enabled
+		"com.microsoft.autoupdate.helper" => enabled
+	}

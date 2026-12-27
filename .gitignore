@@ -1,0 +1,12 @@
+# Build artifacts
+TaskManagerClone.xcodeproj/
+Build/
+BuildRel*/
+BuildMAS/
+DerivedData/
+Releases/
+*.dmg
+*.xcarchive
+
+# macOS
+.DS_Store

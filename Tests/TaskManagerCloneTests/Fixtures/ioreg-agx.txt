@@ -1,0 +1,2 @@
++/-  <AGXAccelerator>  {  "IOClass" = "AGXAcceleratorG16X";
+"PerformanceStatistics" = {"In use system memory (driver)"=0,"Alloc system memory"=10261839872,"Tiler Utilization %"=20,"recoveryCount"=0,"lastRecoveryTime"=0,"Renderer Utilization %"=23,"TiledSceneBytes"=950272,"Device Utilization %"=23,"SplitSceneCount"=0,"Allocated PB Size"=154533888,"In use system memory"=943734784} }

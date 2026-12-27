@@ -1,0 +1,4 @@
+E-Cluster HW active frequency: 1877 MHz
+E-Cluster HW active residency:  78.42% (1020 MHz:  26% 1404 MHz: 3.8% 1788 MHz: 5.0% 2112 MHz: 6.9% 2352 MHz:  12% 2532 MHz: 7.7% 2592 MHz:  17%)
+P0-Cluster HW active frequency: 2695 MHz
+P0-Cluster HW active residency:   8.57% (1260 MHz: 3.2% 1512 MHz: .21% 1800 MHz: .35% 2088 MHz: .23% 2352 MHz: .33% 2616 MHz: .26% 2868 MHz: .06% 3096 MHz: .29% 3300 MHz: .17% 3468 MHz: .22% 3624 MHz: .06% 3756 MHz: .08% 3852 MHz: .11% 3924 MHz: .04% 3996 MHz: .38% 4044 MHz: .72% 4104 MHz: .01% 4416 MHz: .60% 4512 MHz: 1.2%)
